@@ -14,40 +14,40 @@
   },
   "model_performance": {
     "Adamic-Adar": {
-      "mrr": 0.2471,
+      "mrr": 0.2458,
       "hits@1_pct": 18.2,
-      "hits@5_pct": 30.2,
-      "hits@10_pct": 33.0,
-      "precision@5": 0.0604,
-      "precision@10": 0.033,
-      "recall@10": 0.33
+      "hits@5_pct": 29.3,
+      "hits@10_pct": 31.3,
+      "precision@5": 0.0586,
+      "precision@10": 0.0313,
+      "recall@10": 0.313
     },
     "Jaccard": {
-      "mrr": 0.233,
-      "hits@1_pct": 15.7,
-      "hits@5_pct": 30.3,
-      "hits@10_pct": 34.0,
-      "precision@5": 0.0606,
-      "precision@10": 0.034,
-      "recall@10": 0.34
+      "mrr": 0.2311,
+      "hits@1_pct": 15.8,
+      "hits@5_pct": 28.8,
+      "hits@10_pct": 32.8,
+      "precision@5": 0.0576,
+      "precision@10": 0.0328,
+      "recall@10": 0.328
     },
     "Topic Cosine": {
-      "mrr": 0.2591,
-      "hits@1_pct": 11.5,
-      "hits@5_pct": 42.8,
+      "mrr": 0.2504,
+      "hits@1_pct": 10.6,
+      "hits@5_pct": 40.7,
       "hits@10_pct": 58.2,
-      "precision@5": 0.0856,
+      "precision@5": 0.0814,
       "precision@10": 0.0582,
       "recall@10": 0.582
     },
     "Hybrid (AA + Topic)": {
-      "mrr": 0.3375,
-      "hits@1_pct": 21.1,
-      "hits@5_pct": 46.8,
-      "hits@10_pct": 61.2,
-      "precision@5": 0.0936,
-      "precision@10": 0.0612,
-      "recall@10": 0.612
+      "mrr": 0.3418,
+      "hits@1_pct": 22.1,
+      "hits@5_pct": 45.9,
+      "hits@10_pct": 61.6,
+      "precision@5": 0.0918,
+      "precision@10": 0.0616,
+      "recall@10": 0.616
     }
   },
   "sample_recommendations": [
@@ -59,7 +59,7 @@
       "adamic_adar_score": 0.0,
       "topic_cosine_similarity": 0.6928,
       "hybrid_score": 0.4157,
-      "hybrid_rank": 14,
+      "hybrid_rank": 15,
       "shared_topics": [
         "T10181",
         "T10028"
@@ -74,7 +74,7 @@
       "adamic_adar_score": 0.0,
       "topic_cosine_similarity": 0.6236,
       "hybrid_score": 0.3742,
-      "hybrid_rank": 1,
+      "hybrid_rank": 2,
       "shared_topics": [
         "T10181",
         "T10201"
@@ -89,10 +89,10 @@
       "adamic_adar_score": 0.0,
       "topic_cosine_similarity": 0.8018,
       "hybrid_score": 0.4811,
-      "hybrid_rank": 5,
+      "hybrid_rank": 3,
       "shared_topics": [
-        "T10622",
         "T10682",
+        "T10622",
         "T10020"
       ],
       "common_neighbors_count": 0
@@ -107,8 +107,8 @@
       "hybrid_score": 1.0,
       "hybrid_rank": 1,
       "shared_topics": [
-        "T10828",
         "T10201",
+        "T10828",
         "T10860"
       ],
       "common_neighbors_count": 3
@@ -123,9 +123,9 @@
       "hybrid_score": 0.7464,
       "hybrid_rank": 1,
       "shared_topics": [
+        "T10862",
         "T12422",
-        "T11636",
-        "T10862"
+        "T11636"
       ],
       "common_neighbors_count": 2
     }

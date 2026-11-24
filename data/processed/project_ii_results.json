@@ -15,26 +15,26 @@
   },
   "modularity_calibration": {
     "resolution_0_5": {
-      "q": 0.9215,
-      "communities": 1413
+      "q": 0.9214,
+      "communities": 1409
     },
     "resolution_1_0": {
-      "q": 0.9261,
-      "communities": 1431
+      "q": 0.9266,
+      "communities": 1432
     },
     "resolution_1_5": {
-      "q": 0.9259,
-      "communities": 1449
+      "q": 0.9258,
+      "communities": 1455
     }
   },
   "top_communities": [
     {
       "community_id": 1,
-      "author_count": 1382,
-      "internal_edges": 12500,
+      "author_count": 1484,
+      "internal_edges": 13828,
       "leading_researchers": [
-        "Luke Zettlemoyer (str=37.5)",
-        "Noah A. Smith (str=23.2)",
+        "Luke Zettlemoyer (str=38.4)",
+        "Noah A. Smith (str=23.1)",
         "Hannaneh Hajishirzi (str=22.4)"
       ],
       "core_topics": [
@@ -50,12 +50,12 @@
     },
     {
       "community_id": 2,
-      "author_count": 702,
-      "internal_edges": 30483,
+      "author_count": 666,
+      "internal_edges": 30128,
       "leading_researchers": [
         "Ryan Babbush (str=18.5)",
-        "Jarrod R. McClean (str=15.7)",
-        "Hartmut Neven (str=14.6)"
+        "Hartmut Neven (str=14.6)",
+        "Jarrod R. McClean (str=13.7)"
       ],
       "core_topics": [
         "Quantum Computing Algorithms and Architecture",
@@ -70,12 +70,12 @@
     },
     {
       "community_id": 3,
-      "author_count": 594,
-      "internal_edges": 4258,
+      "author_count": 511,
+      "internal_edges": 3801,
       "leading_researchers": [
-        "Zhiyuan Liu (str=26.3)",
-        "Maosong Sun (str=23.6)",
-        "Jie Tang (str=10.4)"
+        "Zhiyuan Liu (str=26.2)",
+        "Maosong Sun (str=23.5)",
+        "Jie Tang (str=10.3)"
       ],
       "core_topics": [
         "Topic Modeling",
@@ -84,58 +84,38 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "key_venues": [
-        "Proceedings of the conference - Association for Computational Linguistics. Meeting",
-        "neural information processing systems"
+        "International Conference on Learning Representations",
+        "Proceedings of the conference - Association for Computational Linguistics. Meeting"
       ]
     },
     {
       "community_id": 4,
-      "author_count": 591,
-      "internal_edges": 7461,
+      "author_count": 504,
+      "internal_edges": 5830,
       "leading_researchers": [
-        "Furu Wei (str=13.6)",
-        "Jianfeng Gao (str=13.0)",
-        "Weizhu Chen (str=9.7)"
-      ],
-      "core_topics": [
-        "Topic Modeling",
-        "Natural Language Processing Techniques",
-        "Domain Adaptation and Few-Shot Learning",
-        "Multimodal Machine Learning Applications"
-      ],
-      "key_venues": [
-        "Proceedings of the conference - Association for Computational Linguistics. Meeting",
-        "Nature"
-      ]
-    },
-    {
-      "community_id": 5,
-      "author_count": 544,
-      "internal_edges": 2561,
-      "leading_researchers": [
-        "Sergey Levine (str=16.5)",
-        "Pieter Abbeel (str=16.5)",
-        "Trevor Darrell (str=11.0)"
+        "David Silver (str=11.8)",
+        "Demis Hassabis (str=11.5)",
+        "Timothy Lillicrap (str=9.9)"
       ],
       "core_topics": [
         "Reinforcement Learning in Robotics",
-        "Domain Adaptation and Few-Shot Learning",
-        "Robot Manipulation and Learning",
-        "Advanced Neural Network Applications"
+        "Artificial Intelligence in Games",
+        "Topic Modeling",
+        "Artificial Intelligence Applications"
       ],
       "key_venues": [
-        "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+        "Nature",
         "neural information processing systems"
       ]
     },
     {
-      "community_id": 6,
-      "author_count": 511,
-      "internal_edges": 14021,
+      "community_id": 5,
+      "author_count": 494,
+      "internal_edges": 13585,
       "leading_researchers": [
-        "Bram van Ginneken (str=8.8)",
+        "Bram van Ginneken (str=9.0)",
         "Pheng\u2010Ann Heng (str=7.9)",
-        "Hao Chen (str=6.9)"
+        "Geert J. S. Litjens (str=7.0)"
       ],
       "core_topics": [
         "AI in cancer detection",
@@ -149,83 +129,103 @@
       ]
     },
     {
-      "community_id": 7,
-      "author_count": 466,
-      "internal_edges": 5487,
+      "community_id": 6,
+      "author_count": 489,
+      "internal_edges": 2218,
       "leading_researchers": [
-        "David Silver (str=11.8)",
-        "Demis Hassabis (str=11.4)",
-        "Timothy Lillicrap (str=9.9)"
+        "Sergey Levine (str=17.2)",
+        "Pieter Abbeel (str=16.5)",
+        "Trevor Darrell (str=11.0)"
       ],
       "core_topics": [
         "Reinforcement Learning in Robotics",
-        "Artificial Intelligence in Games",
-        "Topic Modeling",
-        "Artificial Intelligence Applications"
+        "Domain Adaptation and Few-Shot Learning",
+        "Robot Manipulation and Learning",
+        "Advanced Neural Network Applications"
       ],
       "key_venues": [
-        "Nature",
-        "Science"
+        "neural information processing systems",
+        "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings"
       ]
     },
     {
-      "community_id": 8,
-      "author_count": 415,
-      "internal_edges": 4870,
+      "community_id": 7,
+      "author_count": 481,
+      "internal_edges": 6886,
       "leading_researchers": [
-        "Kai-Wei Chang (str=6.8)",
-        "William Yang Wang (str=6.0)",
-        "Stella Biderman (str=4.2)"
+        "Jianfeng Gao (str=11.7)",
+        "Furu Wei (str=10.7)",
+        "Weizhu Chen (str=9.6)"
       ],
       "core_topics": [
-        "Natural Language Processing Techniques",
         "Topic Modeling",
-        "Speech Recognition and Synthesis",
+        "Natural Language Processing Techniques",
+        "Domain Adaptation and Few-Shot Learning",
         "Multimodal Machine Learning Applications"
       ],
       "key_venues": [
         "Proceedings of the conference - Association for Computational Linguistics. Meeting",
-        "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+        "Nature"
+      ]
+    },
+    {
+      "community_id": 8,
+      "author_count": 449,
+      "internal_edges": 3603,
+      "leading_researchers": [
+        "David Bau (str=7.8)",
+        "Karthik Narasimhan (str=6.0)",
+        "Max Tegmark (str=5.9)"
+      ],
+      "core_topics": [
+        "Explainable Artificial Intelligence (XAI)",
+        "Ethics and Social Impacts of AI",
+        "Topic Modeling",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "key_venues": [
+        "Transactions on machine learning research",
+        "neural information processing systems"
       ]
     },
     {
       "community_id": 9,
-      "author_count": 398,
-      "internal_edges": 2145,
+      "author_count": 411,
+      "internal_edges": 9804,
       "leading_researchers": [
-        "Philip S. Yu (str=16.7)",
-        "Shirui Pan (str=10.4)",
-        "Wenwu Zhu (str=9.9)"
+        "Junzhou Huang (str=4.0)",
+        "Makesh Narsimhan Sreedhar (str=3.0)",
+        "Sen Yang (str=3.0)"
       ],
       "core_topics": [
-        "Topic Modeling",
-        "Advanced Graph Neural Networks",
-        "Natural Language Processing Techniques",
-        "Domain Adaptation and Few-Shot Learning"
+        "Artificial Intelligence in Healthcare and Education",
+        "Machine Learning in Healthcare",
+        "AI in cancer detection",
+        "Radiomics and Machine Learning in Medical Imaging"
       ],
       "key_venues": [
-        "Proceedings of the AAAI Conference on Artificial Intelligence",
-        "IEEE Transactions on Knowledge and Data Engineering"
+        "Nature Medicine",
+        "Nature"
       ]
     },
     {
       "community_id": 10,
       "author_count": 390,
-      "internal_edges": 2610,
+      "internal_edges": 9932,
       "leading_researchers": [
-        "Quoc Viet Le (str=18.0)",
-        "Nicholas Evans (str=10.9)",
-        "Massimiliano Todisco (str=10.0)"
+        "Mikhail D. Lukin (str=9.7)",
+        "Dolev Bluvstein (str=6.0)",
+        "Christopher R. Monroe (str=5.7)"
       ],
       "core_topics": [
-        "Topic Modeling",
-        "Speech Recognition and Synthesis",
-        "Natural Language Processing Techniques",
-        "Speech and Audio Processing"
+        "Quantum Computing Algorithms and Architecture",
+        "Quantum Information and Cryptography",
+        "Quantum many-body systems",
+        "Quantum Mechanics and Applications"
       ],
       "key_venues": [
-        "neural information processing systems",
-        "IEEE International Conference on Acoustics Speech and Signal Processing"
+        "Nature",
+        "PRX Quantum"
       ]
     }
   ],
