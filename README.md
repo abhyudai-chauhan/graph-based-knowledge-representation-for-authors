@@ -1,6 +1,10 @@
 # Graph-Based Knowledge Graph for Research Collaboration Analysis
 **Academic Project Title 34: Final Multi-Phase Implementation & Research Repository**
 
+- **Author & Maintainer:** Abhyudai Chauhan (`abhyudai.cse.dev@gmail.com`)
+- **GitHub Repository:** [https://github.com/abhyudai-chauhan/graph-based-knowledge-representation-for-authors](https://github.com/abhyudai-chauhan/graph-based-knowledge-representation-for-authors)
+- **Detailed Project Context & Results Report:** See [PROJECT_CONTEXT_AND_RESULTS.md](PROJECT_CONTEXT_AND_RESULTS.md) for full audit findings, methodology, and empirical metrics.
+
 An end-to-end, reproducible framework for constructing, analyzing, and querying a heterogeneous scholarly Knowledge Graph and recommending future research collaborators. The project combines bibliographic entity extraction, Newman-weighted co-authorship networks, multi-resolution Louvain community detection, temporal collaboration dynamics, and a hybrid prospective collaborator recommender evaluated on a strict temporal split.
 
 > **Provisional Scope Notice:**  
@@ -147,17 +151,21 @@ python src/recommendation/collaborator_recommender.py
 *Outputs generated:* `data/processed/project_iii_recommendation_results.json`.
 
 #### Step 4: Run the Local Interactive Prototype Dashboard
-Launch the FastAPI dashboard to interactively search researchers, view ego-networks, and generate prospective recommendations:
+Launch the FastAPI dashboard to interactively search researchers, view ego-networks, and generate prospective recommendations.
+
+**Option A (1-Click Windows Launcher):**
+Double-click `run_dashboard.bat` in the project root.
+
+**Option B (Command Line):**
 ```bash
-python src/dashboard/app.py
+python app.py
+```
+*Or:*
+```bash
+python run_dashboard.py
 ```
 Open your web browser and navigate to:
 **`http://127.0.0.1:8000`**
-
-To verify the dashboard test suite:
-```bash
-python src/dashboard/test_dashboard.py
-```
 
 ---
 
